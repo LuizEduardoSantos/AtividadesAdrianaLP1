@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="420.0" prefWidth="720.0"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="atividade6.feira.FrutasFeiraController">
+
+    <children>
+        <Label layoutX="30.0" layoutY="30.0" text="Nome da fruta" />
+        <TextField fx:id="txtNome" layoutX="180.0" layoutY="26.0" prefWidth="180.0" />
+
+        <Label layoutX="30.0" layoutY="70.0" text="Preço" />
+        <TextField fx:id="txtPreco" layoutX="180.0" layoutY="66.0" prefWidth="180.0" />
+
+        <Label layoutX="30.0" layoutY="110.0" text="Quantidade em estoque" />
+        <TextField fx:id="txtEstoque" layoutX="180.0" layoutY="106.0" prefWidth="180.0" />
+
+        <Label layoutX="30.0" layoutY="150.0" text="Quantidade da operação" />
+        <TextField fx:id="txtQuantidadeOperacao" layoutX="180.0" layoutY="146.0" prefWidth="180.0" />
+
+        <Button layoutX="30.0" layoutY="220.0" mnemonicParsing="false"
+                onAction="#criarFruta" prefWidth="140.0" text="Cadastrar" />
+
+        <Button layoutX="210.0" layoutY="220.0" mnemonicParsing="false"
+                onAction="#venderFruta" prefWidth="140.0" text="Vender" />
+
+        <Button layoutX="30.0" layoutY="270.0" mnemonicParsing="false"
+                onAction="#adicionarEstoque" prefWidth="140.0" text="Adicionar Estoque" />
+
+        <Button layoutX="210.0" layoutY="270.0" mnemonicParsing="false"
+                onAction="#consultarEstoque" prefWidth="140.0" text="Consultar Estoque" />
+
+        <TextArea fx:id="txtResultado" layoutX="410.0" layoutY="26.0"
+                  prefHeight="320.0" prefWidth="260.0" />
+    </children>
+</AnchorPane>
